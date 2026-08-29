@@ -13,7 +13,7 @@ From the address listed below (you'll need its private key / hardware wallet), s
 - **To**: `0x9fa8fa61a10ff892e4ebceb7f4e0fc684c2ce0a9`
 - **Value**: 0 ETH
 - **Data**: `0xe84f7054` (selector for `refundMyIcoInvestment()`)
-- **Gas**: ~60,000
+- **Gas**: about 60,000
 
 Or with [foundry](https://book.getfoundry.sh/):
 
@@ -26,7 +26,7 @@ cast send 0x9fa8fa61a10ff892e4ebceb7f4e0fc684c2ce0a9 \
 
 The contract will send your ETH directly to your address.
 
-## Eligible addresses (46 total, ~905 ETH refundable)
+## Eligible addresses (46 total, about 905 ETH refundable)
 
 | Address | Refundable |
 |---|---|

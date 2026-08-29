@@ -1,4 +1,8 @@
-# HongCoin ICO: white-hat recovery of ~1,003 ETH
+<p align="center">
+  <img src="./banner.png" alt="HongCoin ICO recovered: 1,003 ETH, frozen nine years, returned to its 48 investors" width="100%">
+</p>
+
+# HongCoin ICO: white-hat recovery of about 1,003 ETH
 
 In August 2016 the HongCoin (HONG) crowdsale raised money on Ethereum and then failed. It
 never reached its minimum and the refund path silently broke, so about **1,003 ETH sat
@@ -7,9 +11,9 @@ returned to the original investors, with the cooperation of the original team, n
 stolen, and no fee taken.
 
 - **Contract:** [`0x9fa8fa61a10ff892e4ebceb7f4e0fc684c2ce0a9`](https://etherscan.io/address/0x9fa8fa61a10ff892e4ebceb7f4e0fc684c2ce0a9) (Solidity 0.3.5, deployed 2016)
-- **Frozen:** ~1,003.6 ETH, untouched from 2016 to 2026
+- **Frozen:** about 1,003.6 ETH, untouched from 2016 to 2026
 - **Unlock executed on-chain:** 27 to 28 May 2026, by an original multisig owner
-- **Returned to investors so far:** 96.5 ETH across 2 holders, with ~905 ETH still claimable
+- **Returned to investors so far:** 96.5 ETH across 2 holders, with about 905 ETH still claimable
 - **Fee taken:** none
 
 If one of the [eligible addresses](./CLAIM.md) is yours, see [CLAIM.md](./CLAIM.md).
@@ -97,11 +101,25 @@ per-holder calldata. They re-checked it, then one of the original multisig owner
 the 41 wraps on mainnet on 27 to 28 May 2026. The whole thing took about a week from first
 contact. It is publicly verifiable: the executing owner's nonce went from 19 to 60 (41
 transactions), `bountyTokensCreated` went from 704030 to 52716, and HongCoin still holds
-~1,003.6 ETH, now waiting on holder refunds.
+about 1,003.6 ETH, now waiting on holder refunds.
 
 From that point the problem stopped being technical and became social. Each of the 48 holders
 has to call `refundMyIcoInvestment()` from their own address. Two have done so, for 96.5 ETH.
 The rest is an outreach problem, since after nine years many keys are lost.
+
+## Verify it on-chain
+
+None of this needs to be taken on trust. Every step is public:
+
+| What | On Etherscan |
+|---|---|
+| HongCoin contract, still holding the ETH | [`0x9fa8...e0a9`](https://etherscan.io/address/0x9fa8fa61a10ff892e4ebceb7f4e0fc684c2ce0a9) |
+| Management multisig (the management body) | [`0xb79a...2d31`](https://etherscan.io/address/0xb79ab5993cef2e0b714a66f3eda73b55de812d31) |
+| Owner who signed the 41 wraps, nonce 19 to 60 | [`0x1212...2925`](https://etherscan.io/address/0x1212ce5652b20c0a8ce493458a5c99db24ed2925) |
+
+- The executing owner's transaction list shows the **41 `execute()` calls** sent on 27 to 28 May 2026.
+- On the contract, `bountyTokensCreated` went from **704030 to 52716** across those calls.
+- The contract balance is still **about 1,003.6 ETH**, waiting on holder refunds, and **96.5 ETH** has already been returned to 2 holders.
 
 ## Claiming
 
@@ -112,7 +130,7 @@ your own.
 
 ## Related recoveries
 
-Same approach, earlier cases, ~19.3 ETH total:
+Same approach, earlier cases, about 19.3 ETH total:
 
 - **A January 2018 ICO, 5.141 ETH.** A public `refund` looped over stored contributors and
   paid each their exact contribution, with no `msg.sender` check. The team never called it
